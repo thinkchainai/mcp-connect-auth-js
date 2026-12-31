@@ -13,6 +13,11 @@ import {
 } from "./types.js";
 import { expectedConnectAuthIssuers } from "./urls.js";
 
+// Tenants sign with one of these. jose only uses a published key whose curve,
+// and `alg` when present, match the token's algorithm, so a token cannot choose
+// an algorithm its key was not made for.
+const CONNECT_AUTH_ALGORITHMS = ["ES256", "ES384"] as const;
+
 function parseScopes(rawScope: unknown): string[] {
   if (typeof rawScope !== "string" || rawScope.trim().length === 0) {
     return [];
@@ -58,7 +63,7 @@ export class ConnectAuthJwtVerifier {
         this.publicConfig.origin_resource,
         this.publicConfig.bundle_proxy_resource,
       ],
-      algorithms: ["ES256"],
+      algorithms: [...CONNECT_AUTH_ALGORITHMS],
     };
   }
 
