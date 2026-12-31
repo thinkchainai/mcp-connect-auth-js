@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.6] - 2026-12-31
+
+Versions 0.1.4 and 0.1.5 were never published: their tags were used up by the blocked 0.1.0 releases described under 0.1.1.
+
+### Added
+
+- `ConnectAuthJwtVerifier` accepts access tokens signed with ES384 (P-384) as well as ES256 (P-256). The token's algorithm must match the key your tenant publishes. Every other algorithm is still rejected.
+
 ## [0.1.3] - 2026-08-24
 
 ### Fixed
@@ -40,6 +48,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optional initialize handshake telemetry hook when your listing enables it
 - Client-side validation for required federation inputs (`federationSecret`, `state`, `subject`)
 
+[0.1.6]: https://github.com/thinkchainai/mcp-connect-auth-js/releases/tag/v0.1.6
 [0.1.3]: https://github.com/thinkchainai/mcp-connect-auth-js/releases/tag/v0.1.3
 [0.1.2]: https://github.com/thinkchainai/mcp-connect-auth-js/releases/tag/v0.1.2
 [0.1.1]: https://github.com/thinkchainai/mcp-connect-auth-js/releases/tag/v0.1.1
