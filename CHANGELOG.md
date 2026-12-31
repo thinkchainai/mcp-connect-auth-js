@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.6] - 2026-12-31
 
-Versions 0.1.4 and 0.1.5 were never published: their tags were used up by the blocked 0.1.0 releases described under 0.1.1.
+There is no 0.1.4 or 0.1.5 on npm. Both tags date from the first release: the v0.1.4 run failed, and the v0.1.5 run published 0.1.0 because `package.json` still said 0.1.0.
 
 ### Added
 
